@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+qrcode
+python-multipart
+pydantic
+pillow
+supabase
+python-dotenv
+requests
